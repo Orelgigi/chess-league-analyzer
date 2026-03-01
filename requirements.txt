@@ -1,0 +1,22 @@
+# Chess League Analyzer
+# pip install -r requirements.txt
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Fuzzy matching
+rapidfuzz>=3.5.0
+
+# Visualization
+plotly>=5.18.0
+
+# Optional but recommended (for faster BeautifulSoup parsing)
+lxml>=4.9.0
+

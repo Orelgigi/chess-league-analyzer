@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+desktop.ini
+
+#data
+National_League/
+ChessPlayers/
+
+# Validation output (reproducible via validator)
+ELO_Validation_Results/
+*.html
+
+# Selenium WebDriver binaries
+chromedriver*
+geckodriver*
+msedgedriver*
+
+# Backup & Misc
+backup/
+*.docs
